@@ -12,7 +12,7 @@ An interactive Power BI dashboard to analyse sales performance across product ca
 - Customers are 510 female and 490 male; the 36-46 age group has the most customers
 
 ## Dashboard
-The dashboard is available as a PDF in this repository: "sales performance"
+Open indhu.pbix in Power BI Desktop to view the interactive dashboard.
 
 ## Note
-The Power BI (.pbix) file and the dataset are not uploaded because of the GitHub file size limit.
+The Power BI file (indhu.pbix) and the dataset (Sales Performance.csv) are available in this repository.
